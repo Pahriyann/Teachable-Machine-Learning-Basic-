@@ -109,10 +109,12 @@ python app.py
 
 ## Rencana Pengembangan
 
-- [ ] [ISI: ide fitur berikutnya]
-- [ ] [ISI: perbaikan yang ingin dilakukan]
+- [ ] Dapat dijalankan via web browser agar orang dapat mengakses ini
+- [ ] Dapat ngetrack jenis benda dengan jelas, dan tidak ada bug saat track benda
+- [ ] Dapat ngetrack dua tangan sekaligus
+- [ ] Memperbanyak hal - hal interaktif agar tidak kosong kosong bgt
 
 ## Pembuat
 
-**[ISI: nama kamu]**, mahasiswa [ISI: jurusan dan kampus].
+**Fachrian Rizkyansyah Putra**, mahasiswa Universitas Islam Indonesia, Prodi Informatika.
 GitHub: [@Pahriyann](https://github.com/Pahriyann)
