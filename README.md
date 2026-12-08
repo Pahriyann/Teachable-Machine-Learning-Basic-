@@ -125,4 +125,4 @@ Python, PySide6 untuk antarmuka, MediaPipe untuk landmark tangan dan wajah, Open
 ## Tim
 
 - Fachrian Rizkyansyah Putra ([@Pahriyann](https://github.com/Pahriyann))
-- [@mskinasih](https://github.com/mskinasih)
+- [Mutiara Sekar Kinasih](https://github.com/mskinasih)
