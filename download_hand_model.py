@@ -1,4 +1,4 @@
-"""Download the official MediaPipe Hand Landmarker model asset."""
+
 from __future__ import annotations
 
 from pathlib import Path
